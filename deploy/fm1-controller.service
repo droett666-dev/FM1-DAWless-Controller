@@ -1,0 +1,12 @@
+# Template: replace paths and User before installing.
+[Unit]
+Description=FM1 DAWless Controller
+After=network.target
+[Service]
+Type=simple
+User=fm1
+WorkingDirectory=/opt/fm1-controller
+ExecStart=/opt/fm1-controller/.venv/bin/python -m fm1_controller.main
+Restart=on-failure
+[Install]
+WantedBy=multi-user.target

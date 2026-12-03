@@ -1,0 +1,7 @@
+# Illustrative only; not loaded in v0.1.0.
+server:
+  host: 127.0.0.1
+  port: 8000
+clock:
+  bpm: 120
+  source: internal

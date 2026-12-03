@@ -1,0 +1,8 @@
+# Illustrative only; not loaded in v0.1.0.
+devices:
+  - id: fm1-1
+    firmware: Sloop
+    transport: simulated
+  - id: fm1-2
+    firmware: GR!mm
+    transport: simulated

@@ -1,0 +1,4 @@
+# Illustrative only; not loaded in v0.1.0.
+presets:
+  - name: Default
+    bpm: 120
